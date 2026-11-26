@@ -9,6 +9,8 @@
   - [⚡ Enrollment](Application-Enrollment)
 - [🛠️ Créer un poste client](Creer-un-poste-client)
 - [🔧 Dépannage console & maintenance](Depannage-console-maintenance)
+- [🚀 Déploiement en salle pilote](Deploiement-salle-pilote)
+- [💾 Déploiement image master & OOBE](Deploiement-image-master-OOBE)
 - [📊 Logiciels & compatibilité](Logiciels-et-compatibilite)
 
 ---

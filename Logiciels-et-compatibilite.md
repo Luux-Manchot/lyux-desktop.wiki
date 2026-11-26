@@ -59,4 +59,5 @@ Matrice des logiciels courants en lycée, leur statut sous Linux, et les alterna
 
 ## 🔗 Source
 
-- [`docs/logiciels-compatibilite.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/logiciels-compatibilite.md)
+- 📌 Page **source unique** — l'ancien `docs/logiciels-compatibilite.md` du repo a été migré ici.
+- Équivalences appliquées par les profils serveur : voir aussi [`lyux-server` wiki](https://github.com/Luux-Manchot/lyux-server/wiki).

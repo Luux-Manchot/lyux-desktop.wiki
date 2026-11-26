@@ -2,8 +2,8 @@
 
 Procédure opérateur : **du démarrage ISO au poste installé et vérifié**.
 
-> 🏗️ Pour **construire l'ISO**, voir le wiki [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki).  
-> Source repo : [`docs/COMMENT_CREER_UN_POSTE.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/COMMENT_CREER_UN_POSTE.md)
+> 🏗️ Pour **construire l'ISO** : [`os-builder/docs/METHODE_BUILD_CLIENT.md`](https://github.com/Luux-Manchot/lyux-os-builder/blob/master/docs/METHODE_BUILD_CLIENT.md) et [`GUIDE_NOUVELLE_METHODE_BUILD_ISO_ET_THEMES.md`](https://github.com/Luux-Manchot/lyux-os-builder/blob/master/docs/GUIDE_NOUVELLE_METHODE_BUILD_ISO_ET_THEMES.md)  
+> 📌 Cette page est la **source unique** (l'ancien `docs/COMMENT_CREER_UN_POSTE.md` du repo a été migré ici).
 
 ---
 
@@ -44,7 +44,7 @@ Procédure opérateur : **du démarrage ISO au poste installé et vérifié**.
 ## 3. ⚙️ Ce que fait le déploiement
 
 1. **Partitionnement MBR** (`parted`) + partition **ext4** label `LYUX_ROOT`.
-2. **Extraction SquashFS** (`unsquashfs`) depuis le média live.
+2. **Extraction SquashFS** (`unsquashfs`) — recherche dans l'ordre : `/run/live/medium/live/filesystem.squashfs`, `/live/…`, `/cdrom/live/…`, `/opt/lyux/lyux-master.squashfs`.
 3. **Config système** : hostname, `/etc/hosts`, `/etc/fstab`, réseau, `RESUME=none`.
 4. **Métadonnées** :
    - `/etc/lyux/enrollment.json`
@@ -88,8 +88,17 @@ ls -l /home              # liens vers /srv/samba/homes/<user>
 
 ---
 
+## 📌 Notes « à corriger dans le code »
+
+- `lyux-installer.sh` écrit `LYUX_BASE="Debian GNU/Linux 13 (Trixie)"` alors que le guide de build annonce Debian 12 **Bookworm** : aligner les deux avant la prochaine release.
+- Les mots de passe présents dans `capture-master.sh` et les anciens scripts de test doivent être remplacés par des variables d'environnement ou un coffre Ansible Vault.
+
+---
+
 ## 🔗 Voir aussi
 
 - [Guide utilisateur poste](Guide-utilisateur-poste)
 - [Application Enrollment](Application-Enrollment) *(ancien flux)*
-- [Wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
+- [Déploiement en salle pilote](Deploiement-salle-pilote)
+- [Déploiement image master & OOBE](Deploiement-image-master-OOBE)
+- Docs build : [`os-builder/docs/`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs)
