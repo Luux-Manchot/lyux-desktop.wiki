@@ -8,21 +8,6 @@ Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 1
 
 ---
 
-## 🧭 Navigation rapide
-
-| Page | Description |
-|---|---|
-| 🚀 [Guide utilisateur poste](Guide-utilisateur-poste) | Connexion, bureau, partages, Veyon, signalement, FAQ |
-| 📦 [Applications](Applications) | Vue d'ensemble des apps du poste |
-| 👋 [Application Welcome](Application-Welcome) | Assistant de premier démarrage |
-| 🖥️ [Application Station](Application-Station) | Station/démo/simulation lycée |
-| 🆘 [Application Report](Application-Report) | Signalement d'incident GLPI/API |
-| ⚡ [Application Enrollment](Application-Enrollment) | Enrôlement OTP *(chemin historique)* |
-| 🛠️ [Créer un poste client](Creer-un-poste-client) | Du boot ISO à la vérification du poste |
-| 📊 [Logiciels et compatibilité](Logiciels-et-compatibilite) | Matrice logiciels & alternatives |
-
----
-
 ## 🗂️ Carte des sources (repo -> wiki)
 
 | Page wiki | Source principale dans le repo |
