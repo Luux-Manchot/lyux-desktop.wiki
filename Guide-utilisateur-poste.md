@@ -12,20 +12,7 @@ Guide orienté **utilisateur / enseignant / élève** pour le poste client LyuX.
 L'écran de connexion **SDDM** affiche identifiant + mot de passe (liste utilisateurs masquée).  
 Les comptes sont gérés centralement (Samba-AD/LDAP) : **aucun état critique n'est stocké localement**.
 
-### Comptes de test (lab uniquement)
-
-> ⚠️ **Lab/test uniquement — ne pas utiliser en production.**
-
-| Utilisateur | Login | Mot de passe | Rôle / salle |
-|---|---|---|---|
-| Lucas Martin | `lucas.martin` | `Eleve2026!` | Élève 1G1 NSI (B204) |
-| Emma Bernard | `emma.bernard` | `Eleve2026!` | Élève 1G1 NSI (B204) |
-| Hugo Dubois | `hugo.dubois` | `Eleve2026!` | Élève 1G2 Sciences (S102) |
-| Léa Thomas | `lea.thomas` | `Eleve2026!` | Élève 1G2 Sciences (S102) |
-| M. Thomas Durand | `thomas.durand` | `Prof2026!` | Enseignant NSI (B204) |
-| Mme Sophie Leroy | `sophie.leroy` | `Prof2026!` | Enseignante Sciences (S102) |
-| Claire Fontaine | `claire.viesco` | `VieSco2026!` | Vie Scolaire |
-| Administrateur IT | `lyux-admin` | `LyuxAdmin2026!` | Admin système |
+> ℹ️ La gestion des comptes, groupes et réinitialisations de mot de passe se fait côté serveur/annuaire. Voir [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki).
 
 ---
 
@@ -44,27 +31,24 @@ Après connexion (**KDE Plasma X11**) :
 
 ---
 
-## 3. 🏫 Salles pilotes
+## 3. 🏫 Salles et postes
 
-### Salle B204 — NSI / Informatique
+Les postes sont organisés par salle et profil pédagogique. Chaque salle peut disposer d'un poste enseignant et de postes élèves, avec les logiciels adaptés à la matière.
 
-| Poste | Rôle | Logiciels clés |
+Exemples de profils :
+
+| Profil | Usage typique | Logiciels clés |
 |---|---|---|
-| `b204-prof` | Enseignant | Veyon Master, Python 3.12, VS Code, Thonny, GeoGebra, LibreOffice |
-| `b204-pc01`, `b204-pc02` | Élèves | Veyon Service, Thonny, VS Code, Idle, Turtle, SQLite Browser, Firefox |
+| **NSI / Informatique** | Programmation, algorithmique, bases de données | Veyon, Python, VS Code, Thonny, GeoGebra, LibreOffice, SQLite Browser, Firefox |
+| **Sciences / Physique-Chimie / SVT** | Expérimentation, modélisation, analyse | Veyon, Avogadro, Tracker, Audacity, LibreOffice Calc, Stellarium, PyMOL, GDM |
 
-### Salle S102 — Sciences / Physique-Chimie & SVT
-
-| Poste | Rôle | Logiciels clés |
-|---|---|---|
-| `s102-prof` | Enseignant | Veyon Master, Avogadro, Tracker, Audacity, LibreOffice Calc |
-| `s102-pc01`, `s102-pc02` | Élèves | Veyon Service, Avogadro, Tracker, Stellarium, PyMOL, GDM |
+> La configuration précise des salles, postes et profils est gérée côté serveur/build. Voir [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki) et [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
 
 ---
 
 ## 4. 👨‍🏫 Supervision pédagogique (Veyon)
 
-Veyon remplace les solutions propriétaires de gestion de classe.
+Veyon permet la gestion de classe.
 
 | Fonction | Usage |
 |---|---|
@@ -89,25 +73,10 @@ Utiliser [Application Report](Application-Report) (`lyux-report`) :
 
 ---
 
-## 6. 🧪 Démarrage rapide (lab Windows / démo)
+## 6. ❓ FAQ poste
 
-```powershell
-# Depuis la racine du workspace
-lyux-desktop\applications\Lancer-LyuX.bat
-# ou
-.\lyux-desktop\applications\lancer-lyux.ps1
-```
-
-Le portail/hub de démo s'ouvre sur `http://localhost:8000`.
-
-> Pour le lab VM (VirtualBox/Vagrant/scripts), voir [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
-
----
-
-## 7. ❓ FAQ poste
-
-### Élève a oublié son mot de passe ?
-Réinitialisation par enseignant autorisé / Vie Scolaire / admin via LAM (côté serveur).  
+### Mot de passe oublié ?
+Réinitialisation par un administrateur / personnel habilité via l'annuaire (côté serveur).  
 👉 [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
 
 ### Clavier en QWERTY / mauvaise disposition ?

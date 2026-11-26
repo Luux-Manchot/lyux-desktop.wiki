@@ -1,37 +1,30 @@
 # 🖥️ Application Station
 
-> **Station de travail / suite interactive de démonstration LyuX (PyQt6).**
+> **Station de travail / interface graphique LyuX (PyQt6).**
 
-`station` permet de tester rapidement des scénarios lycée **sans attendre une installation VM complète**.
+`station` fournit l'interface de station de travail LyuX pour les usages poste client.
 
 ---
 
-## ✨ Scénarios simulés
+## ✨ Fonctionnalités
 
-| Scénario | Ce qu'on peut tester |
+| Fonction | Description |
 |---|---|
-| 🔐 **Écran de connexion** | Profils Éléves 1G1 (B204), 1G2 (S102), Enseignants, Vie Scolaire, Direction |
-| 🖥️ **Bureau KDE Plasma** | Barre des tâches, menu, indicateurs, espace personnel simulé, partages classes |
-| 👨‍🏫 **Console enseignant (Veyon)** | Vue mosaïque, verrouillage écrans, reset mot de passe élève |
-| 🆘 **Widget Helpdesk** | Création ticket avec capture via [Application Report](Application-Report) |
-| ⚡ **Enrôlement express** | Attribution salle, hostname auto, profil matière |
+| 🔐 **Écran de connexion** | Sélection de profil et ouverture de session |
+| 🖥️ **Bureau LyuX** | Environnement de travail style KDE Plasma, avec accès aux espaces et indicateurs |
+| 👨‍🏫 **Console enseignant (Veyon)** | Supervision de classe, verrouillage écrans, actions pédagogiques |
+| 🆘 **Signalement** | Accès au widget [Application Report](Application-Report) |
+| ⚡ **Enrôlement poste** | Accompagnement des opérations d'enrôlement selon le flux prévu |
 
 ---
 
-## 🚀 Lancement local
+## 🚀 Lancement
 
 ```bash
 cd lyux-desktop/applications/station
 pip install -r requirements.txt
 python src/main.py
 ```
-
----
-
-## ⚠️ Notes
-
-- Outil de **simulation/démo/test rapide** — ne remplace pas la validation sur VM/poste réel.
-- Les identifiants de démo doivent rester confinés au **lab/test**.
 
 ---
 

@@ -45,7 +45,7 @@ Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 1
 |---|---|---|
 | `lyux-desktop/docs/METHODE_BUILD_CLIENT.md` | 🏗️ [`lyux-os-builder` wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | Build ISO, Ansible, capture master, overlay |
 | `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections serveur) | 🧰 [`lyux-server` wiki](https://github.com/Luux-Manchot/lyux-server/wiki) | Cockpit, LAM, GLPI admin, Traefik, Kuma, Docker |
-| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections lab/build VM) | 🏗️ [`lyux-os-builder` wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | VirtualBox/Vagrant/build/lab |
+| .github/docs/GUIDE_UTILISATEUR_COMPLET.md (sections build/déploiement) | 🏗️ [lyux-os-builder wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | Build ISO, Ansible, déploiement |
 | `PROJECT.md`, `ROADMAP.md`, `TEST_INFRA.md` | 🗃️ Wiki central / org | Vision transverse multi-repos |
 
 ---
@@ -56,5 +56,5 @@ Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 1
 |---|---|---|
 | `lyux-desktop` | Poste client, apps, UX KDE | **Vous êtes ici** |
 | `lyux-server` | API, Cockpit, infra, annuaire, services | [Wiki](https://github.com/Luux-Manchot/lyux-server/wiki) |
-| `lyux-os-builder` | ISO, Ansible, profil desktop, lab VM | [Wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) |
+| `lyux-os-builder` | ISO, Ansible, profil desktop, déploiement | [Wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) |
 | `LyuX` *(archivé)* | Ancien monorepo / index historique | [Wiki](https://github.com/Luux-Manchot/LyuX/wiki) |

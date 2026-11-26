@@ -12,15 +12,13 @@ Les applications poste sont dans [`lyux-desktop/applications/`](https://github.c
 | App | Rôle | Statut | Page |
 |---|---|---:|---|
 | 👋 **welcome** | Assistant premier démarrage, guide par rôle | Déployée / autostart | [Application Welcome](Application-Welcome) |
-| 🖥️ **station** | Station de démo/simulation, scénarios lycée, Veyon | Test / simulation | [Application Station](Application-Station) |
+| 🖥️ **station** | Interface/station de travail LyuX | Application poste | [Application Station](Application-Station) |
 | 🆘 **report** | Signalement incident + métadonnées + capture | Intégration GLPI/API | [Application Report](Application-Report) |
-| ⚡ **enrollment** | Enrôlement OTP / preseed-Calamares | Chemin historique | [Application Enrollment](Application-Enrollment) |
-
-> 🗑️ `lyux-cli` a été supprimé (inutilisé).
+| ⚡ **enrollment** | Enrôlement preseed/Calamares | Chemin historique | [Application Enrollment](Application-Enrollment) |
 
 ---
 
-## 🚀 Démarrage rapide (dev)
+## 🚀 Démarrage rapide
 
 ```bash
 # Depuis lyux-desktop/applications

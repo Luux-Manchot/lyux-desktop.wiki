@@ -1,6 +1,6 @@
 # 🛠️ Créer un poste client LyuX
 
-Procédure opérateur : **de l'ISO au poste installé et vérifié**.
+Procédure opérateur : **du démarrage ISO au poste installé et vérifié**.
 
 > 🏗️ Pour **construire l'ISO**, voir le wiki [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki).  
 > Source repo : [`docs/COMMENT_CREER_UN_POSTE.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/COMMENT_CREER_UN_POSTE.md)
@@ -15,15 +15,14 @@ Procédure opérateur : **de l'ISO au poste installé et vérifié**.
   ```
   > Sans serveur, l'installateur refuse de continuer (bâtiments/salles viennent du serveur).
 - ISO `lyux-client-autonomous-installer.iso`.
-- VM (VirtualBox/Vagrant) ou machine physique, disque vierge, boot BIOS ou UEFI.
+- Machine cible avec disque vierge, boot BIOS ou UEFI.
 
 ---
 
 ## 1. 💿 Démarrer l'installateur
 
-1. Créer la VM : **2 Go RAM**, **2 vCPU**, disque **>= 25 Go**.
-2. Attacher l'ISO comme lecteur optique, démarrer.
-3. L'installateur se lance automatiquement sur `/dev/tty1` via `lyux-installer.service` (repli `/root/.profile`).
+1. Démarrer la machine sur l'ISO.
+2. L'installateur se lance automatiquement sur `/dev/tty1` via `lyux-installer.service` (repli `/root/.profile`).
 
 ---
 
@@ -46,7 +45,7 @@ Procédure opérateur : **de l'ISO au poste installé et vérifié**.
 
 1. **Partitionnement MBR** (`parted`) + partition **ext4** label `LYUX_ROOT`.
 2. **Extraction SquashFS** (`unsquashfs`) depuis le média live.
-3. **Config système** : hostname, `/etc/hosts`, `/etc/fstab`, réseau, nettoyage services VM capture, `RESUME=none`.
+3. **Config système** : hostname, `/etc/hosts`, `/etc/fstab`, réseau, `RESUME=none`.
 4. **Métadonnées** :
    - `/etc/lyux/enrollment.json`
    - `/etc/lyux/version`
@@ -86,13 +85,6 @@ ls -l /home              # liens vers /srv/samba/homes/<user>
 | « unsquashfs introuvable » | Overlay incomplet | Vérifier `zz-installer.squashfs` |
 | Ne boot pas | GRUB/UUID erroné | Vérifier `/var/log/lyux-install.log` (live) |
 | Absent du parc | Enrôlement échoué | Vérifier log install + connectivité `:8000` |
-
----
-
-## 6. ⚠️ Points de vigilance
-
-- `lyux-installer.sh` a historiquement pu avoir un `LYUX_BASE` divergent (Debian 12/13) : aligner avant release.
-- Aucun secret en dur dans scripts build/capture : variables d'environnement ou Ansible Vault.
 
 ---
 

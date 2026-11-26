@@ -1,8 +1,8 @@
 # ⚡ Application Enrollment
 
-> **Assistant d'enrôlement OTP / initialisation machine (chemin historique preseed/Calamares).**
+> **Assistant d'enrôlement / initialisation machine (chemin historique preseed/Calamares).**
 
-`enrollment` était le point d'entrée au premier démarrage d'un poste vierge dans l'ancien flux.
+`enrollment` était utilisé pour le premier démarrage d'un poste vierge dans l'ancien flux.
 
 ---
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🔄 Flux historique (OTP)
+## 🔄 Flux historique
 
 ```mermaid
 sequenceDiagram
@@ -26,22 +26,12 @@ sequenceDiagram
     participant GIT as ⚙️ Dépôt Ansible local
 
     USB->>API: 1. Détection serveur & test connexion
-    USB->>API: 2. Envoi OTP + specs hardware (MAC, RAM, CPU)
+    USB->>API: 2. Envoi informations machine
     API-->>USB: 3. Hostname + profil de salle
     USB->>USB: 4. Application hostname local
     USB->>GIT: 5. ansible-pull (profil salle)
     GIT-->>USB: 6. Installation logiciels & jonction domaine
     USB->>USB: 7. Redémarrage prêt à l'emploi
-```
-
----
-
-## 🚀 Test manuel (ancien flux)
-
-```bash
-cd lyux-desktop/applications/enrollment
-pip install -r requirements.txt
-python src/enroll.py --server http://192.168.100.10:8000 --otp LYUX-DEMO-2026 --room B204
 ```
 
 ---
