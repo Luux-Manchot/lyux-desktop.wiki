@@ -25,6 +25,20 @@ flowchart TD
 
 ---
 
+## 🖱️ Variante « 3 clics » (assistant au premier allumage)
+
+1. **Écriture disque (~1 min)** : l'image master est clonée sur le SSD (clé USB rapide ou multicast Clonezilla/FOG).
+2. **Premier allumage** :
+   - **Écran 1 — langue & clavier** : Français, clavier AZERTY par défaut.
+   - **Écran 2 — serveur** : détection automatique de l'API LyuX (ou saisie manuelle).
+   - **Écran 3 — salle** : choix de la salle dans le menu déroulant.
+   - **« Terminer »**.
+3. **Machine prête** : intégration au domaine (`realmd`/`SSSD`), nom d'hôte attribué automatiquement (ex. `<salle>-pcNN`), écran de connexion **SDDM**.
+
+> 📌 La méthode en production est l'**ISO autonome** ([Créer un poste client](Creer-un-poste-client)) ; l'assistant *Calamares* est évalué comme variante (voir `os-builder/docs/ADR-001-ISO-SOCLE-PLASMA-PROFIL-SERVEUR.md` et `PLAN_CLIENT_UNIVERSEL_PROFILS_SERVEUR.md`).
+
+---
+
 ## 🗂️ Salles et profils
 
 Les salles, bâtiments et profils affectés sont **définis côté serveur** (catalogue des salles, profils de la salle) : l'image disque reste **générique** et ne contient aucun identifiant, adresse de serveur ou salle propre à un établissement.

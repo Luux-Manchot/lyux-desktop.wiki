@@ -42,7 +42,7 @@ Exemples de profils :
 | **NSI / Informatique** | Programmation, algorithmique, bases de données | Veyon, Python, VS Code, Thonny, GeoGebra, LibreOffice, SQLite Browser, Firefox |
 | **Sciences / Physique-Chimie / SVT** | Expérimentation, modélisation, analyse | Veyon, Avogadro, Tracker, Audacity, LibreOffice Calc, Stellarium, PyMOL, GDM |
 
-> La configuration précise des salles, postes et profils est gérée côté serveur/build. Voir [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki) et [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+> La configuration précise des salles, postes et profils est gérée côté serveur/build. Voir [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki) et [docs build `os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs).
 
 ---
 
@@ -59,7 +59,7 @@ Veyon permet la gestion de classe.
 | ⏻ **Arrêt/redémarrage** | Action collective fin de séance |
 
 > 🔑 Authentification RSA : clé publique sur postes élèves, clé privée uniquement sur poste enseignant (groupe `professeurs`).  
-> Déploiement/config clés : [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+> Déploiement/config clés : [docs build `os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs).
 
 ---
 
@@ -100,4 +100,4 @@ Console texte en `Ctrl+Alt+F2`, dépannage `root` : voir [Dépannage console & m
 - [Créer un poste client](Creer-un-poste-client)
 - [Logiciels et compatibilité](Logiciels-et-compatibilite)
 - [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
-- [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
+- [docs build `os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs)

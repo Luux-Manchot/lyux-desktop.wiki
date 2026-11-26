@@ -20,7 +20,7 @@ Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 1
 | Application Enrollment | [`applications/enrollment/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/enrollment/README.md) |
 | Créer un poste client | ✅ *migré ici* (l'ancien `docs/COMMENT_CREER_UN_POSTE.md` a été supprimé du repo) |
 | Logiciels et compatibilité | ✅ *migré ici* (l'ancien `docs/logiciels-compatibilite.md` a été supprimé du repo) |
-| Guide utilisateur poste | Extrait adapté de `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` |
+| Guide utilisateur poste | ✅ *migré ici* — `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` a été **scindé** (poste ici, serveur sur `lyux-server`, lab non migré) puis supprimé |
 | Dépannage console & maintenance | `os-builder/docs/GUIDE_CLES_MAINTENANCE_ADMIN.md` *(version à jour & corrigée)* + `applications/enrollment/src/maintenance.py` |
 | Déploiement en salle pilote | ✅ *migré ici* depuis `os-builder/docs/guide-deploiement-salle.md` |
 | Déploiement image master & OOBE | ✅ *migré ici* depuis `os-builder/docs/deploiement-image-master-oobe.md` (identifiants retirés, unité corrigée) |

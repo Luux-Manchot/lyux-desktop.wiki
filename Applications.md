@@ -35,7 +35,7 @@ python report/src/system_info.py
 Les applications sont installées dans `/opt/lyux/apps/<nom>/` par la chaîne de build.
 
 - Procédure poste : [Créer un poste client](Creer-un-poste-client)
-- Build/Ansible/ISO : [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
+- Build/Ansible/ISO : [docs build `lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/tree/master/docs)
 
 ---
 
