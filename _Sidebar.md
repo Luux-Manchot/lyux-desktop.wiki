@@ -8,6 +8,7 @@
   - [🆘 Report](Application-Report)
   - [⚡ Enrollment](Application-Enrollment)
 - [🛠️ Créer un poste client](Creer-un-poste-client)
+- [🔧 Dépannage console & maintenance](Depannage-console-maintenance)
 - [📊 Logiciels & compatibilité](Logiciels-et-compatibilite)
 
 ---

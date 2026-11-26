@@ -91,6 +91,9 @@ Vérifier connectivité API `:8000`, logs `/var/log/lyux-install.log` (live), et
 
 ---
 
+### Le PC n'affiche plus l'écran de connexion / impossible de se connecter ?
+Console texte en `Ctrl+Alt+F2`, dépannage `root` : voir [Dépannage console & maintenance](Depannage-console-maintenance).
+
 ## 🔗 Voir aussi
 
 - [Applications](Applications)

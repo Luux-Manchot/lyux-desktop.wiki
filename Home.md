@@ -21,6 +21,7 @@ Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 1
 | Créer un poste client | [`docs/COMMENT_CREER_UN_POSTE.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/COMMENT_CREER_UN_POSTE.md) |
 | Logiciels et compatibilité | [`docs/logiciels-compatibilite.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/logiciels-compatibilite.md) |
 | Guide utilisateur poste | Extrait adapté de `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` |
+| Dépannage console & maintenance | `os-builder/docs/GUIDE_CLES_MAINTENANCE_ADMIN.md` *(version à jour & corrigée)* + `applications/enrollment/src/maintenance.py` |
 
 ---
 
