@@ -1,21 +1,29 @@
-# Application Enrollment
+# ⚡ Application Enrollment
 
 > **Assistant d'enrôlement OTP / initialisation machine (chemin historique preseed/Calamares).**
 
-`enrollment` était le point d'entrée pour le premier démarrage d'un poste vierge dans l'ancien flux. 
+`enrollment` était le point d'entrée au premier démarrage d'un poste vierge dans l'ancien flux.
 
-## Statut
+---
 
-- **Chemin historique** : preseed / Calamares.
-- **Nouveau flux recommandé** : l'installateur autonome `lyux-installer.sh` enrôle directement via `POST /api/v1/parc/enroll`. Voir [Créer un poste client](Creer-un-poste-client).
+## 📌 Statut
 
-## Flux historique (OTP)
+| Élément | Statut |
+|---|---|
+| Flux preseed / Calamares | 🕰️ Historique |
+| Nouvel installateur autonome `lyux-installer.sh` | ✅ Flux recommandé (`POST /api/v1/parc/enroll`) |
+
+👉 Voir [Créer un poste client](Creer-un-poste-client) pour le flux actuel.
+
+---
+
+## 🔄 Flux historique (OTP)
 
 ```mermaid
 sequenceDiagram
-    participant USB as Poste vierge (USB LyuX)
-    participant API as LyuX Control API
-    participant GIT as Dépôt Ansible local
+    participant USB as 💻 Poste vierge (USB LyuX)
+    participant API as 🌐 LyuX Control API
+    participant GIT as ⚙️ Dépôt Ansible local
 
     USB->>API: 1. Détection serveur & test connexion
     USB->>API: 2. Envoi OTP + specs hardware (MAC, RAM, CPU)
@@ -26,7 +34,9 @@ sequenceDiagram
     USB->>USB: 7. Redémarrage prêt à l'emploi
 ```
 
-## Test manuel (ancien flux)
+---
+
+## 🚀 Test manuel (ancien flux)
 
 ```bash
 cd lyux-desktop/applications/enrollment
@@ -34,7 +44,9 @@ pip install -r requirements.txt
 python src/enroll.py --server http://192.168.100.10:8000 --otp LYUX-DEMO-2026 --room B204
 ```
 
-## Structure
+---
+
+## 📂 Structure
 
 ```text
 enrollment/
@@ -42,10 +54,12 @@ enrollment/
 ├── systemd/lyux-enrollment.service
 ├── src/
 │   ├── enroll.py
-│   ├── hardware.py
+│   └── hardware.py
 └── README.md
 ```
 
-## Source
+---
 
-- Repo : [`lyux-desktop/applications/enrollment`](https://github.com/Luux-Manchot/lyux-desktop/tree/dev/applications/enrollment)
+## 🔗 Source
+
+- [`applications/enrollment/`](https://github.com/Luux-Manchot/lyux-desktop/tree/dev/applications/enrollment)

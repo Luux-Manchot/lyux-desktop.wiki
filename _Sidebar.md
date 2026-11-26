@@ -1,17 +1,19 @@
-## LyuX Desktop
+## 🖥️ LyuX Desktop
 
-- [Accueil](Home)
-- [Guide utilisateur poste](Guide-utilisateur-poste)
-- [Applications](Applications)
-  - [Welcome](Application-Welcome)
-  - [Station](Application-Station)
-  - [Report](Application-Report)
-  - [Enrollment](Application-Enrollment)
-- [Créer un poste client](Creer-un-poste-client)
-- [Logiciels et compatibilité](Logiciels-et-compatibilite)
+- [🏠 Accueil](Home)
+- [🚀 Guide utilisateur poste](Guide-utilisateur-poste)
+- [📦 Applications](Applications)
+  - [👋 Welcome](Application-Welcome)
+  - [🖥️ Station](Application-Station)
+  - [🆘 Report](Application-Report)
+  - [⚡ Enrollment](Application-Enrollment)
+- [🛠️ Créer un poste client](Creer-un-poste-client)
+- [📊 Logiciels & compatibilité](Logiciels-et-compatibilite)
 
-## Autres wikis
+---
 
-- [lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
-- [lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
-- [LyuX (archivé)](https://github.com/Luux-Manchot/LyuX/wiki)
+## 🔗 Autres wikis
+
+- [🧰 lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
+- [🏗️ lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
+- [🗃️ LyuX (archivé)](https://github.com/Luux-Manchot/LyuX/wiki)

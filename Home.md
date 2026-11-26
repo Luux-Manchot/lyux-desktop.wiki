@@ -1,34 +1,60 @@
-# Wiki LyuX Desktop
+# 🖥️ Wiki LyuX Desktop
 
-Bienvenue sur le wiki du dépôt **`lyux-desktop`** (poste client LyuX, Debian 13 / KDE Plasma 6).
+Bienvenue sur le wiki de **`lyux-desktop`** — le poste client LyuX (**Debian 13 / KDE Plasma 6**).
 
-> Ce wiki reprend et structure la documentation orientée **poste client**. La documentation de build/ISO/Ansible est principalement portée par le wiki de [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki). La documentation serveur/API/infra est portée par [`lyux-server`](https://github.com/Luux-Manchot/lyux-server/wiki). L'ancien wiki central `Luux-Manchot/LyuX` reste archivé comme index historique.
+> 💡 Ce wiki documente tout ce qui concerne le **poste client** : applications, expérience utilisateur, enrôlement poste, compatibilité logicielle.  
+> Les sujets **build/ISO/Ansible** vont sur [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki), les sujets **serveur/API/infra** sur [`lyux-server`](https://github.com/Luux-Manchot/lyux-server/wiki).  
+> L'ancien wiki `Luux-Manchot/LyuX` reste archivé comme index historique.
 
-## Pages
+---
 
-- [Guide utilisateur poste](Guide-utilisateur-poste) — connexion, bureau, partages, Veyon, signalement, FAQ.
-- [Applications](Applications) — vue d'ensemble des apps du poste.
-  - [Welcome](Application-Welcome)
-  - [Station](Application-Station)
-  - [Report](Application-Report)
-  - [Enrollment](Application-Enrollment) *(chemin historique)*
-- [Créer un poste client](Creer-un-poste-client) — procédure opérateur du boot ISO à la vérification.
-- [Logiciels et compatibilité](Logiciels-et-compatibilite) — matrice logiciels Windows/Linux/alternatives.
+## 🧭 Navigation rapide
 
-## Sources dans le dépôt
-
-| Page wiki | Source principale (repo) |
+| Page | Description |
 |---|---|
-| Home | `lyux-desktop/README.md` |
-| Applications | `lyux-desktop/applications/README.md` + READMEs des apps |
-| Créer un poste client | `lyux-desktop/docs/COMMENT_CREER_UN_POSTE.md` |
-| Logiciels et compatibilité | `lyux-desktop/docs/logiciels-compatibilite.md` |
-| Guide utilisateur poste | extrait/adaptation de `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (parties poste/client) |
+| 🚀 [Guide utilisateur poste](Guide-utilisateur-poste) | Connexion, bureau, partages, Veyon, signalement, FAQ |
+| 📦 [Applications](Applications) | Vue d'ensemble des apps du poste |
+| 👋 [Application Welcome](Application-Welcome) | Assistant de premier démarrage |
+| 🖥️ [Application Station](Application-Station) | Station/démo/simulation lycée |
+| 🆘 [Application Report](Application-Report) | Signalement d'incident GLPI/API |
+| ⚡ [Application Enrollment](Application-Enrollment) | Enrôlement OTP *(chemin historique)* |
+| 🛠️ [Créer un poste client](Creer-un-poste-client) | Du boot ISO à la vérification du poste |
+| 📊 [Logiciels et compatibilité](Logiciels-et-compatibilite) | Matrice logiciels & alternatives |
 
-## À déplacer vers d'autres wikis
+---
 
-| Document | Destination recommandée | Raison |
+## 🗂️ Carte des sources (repo -> wiki)
+
+| Page wiki | Source principale dans le repo |
+|---|---|
+| Home | [`README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/README.md) |
+| Applications | [`applications/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/README.md) |
+| Application Welcome | [`applications/welcome/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/welcome/README.md) |
+| Application Station | [`applications/station/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/station/README.md) |
+| Application Report | [`applications/report/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/report/README.md) |
+| Application Enrollment | [`applications/enrollment/README.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/applications/enrollment/README.md) |
+| Créer un poste client | [`docs/COMMENT_CREER_UN_POSTE.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/COMMENT_CREER_UN_POSTE.md) |
+| Logiciels et compatibilité | [`docs/logiciels-compatibilite.md`](https://github.com/Luux-Manchot/lyux-desktop/blob/dev/docs/logiciels-compatibilite.md) |
+| Guide utilisateur poste | Extrait adapté de `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` |
+
+---
+
+## 🔀 Docs à déplacer vers d'autres wikis
+
+| Document | Cible recommandée | Pourquoi |
 |---|---|---|
-| `lyux-desktop/docs/METHODE_BUILD_CLIENT.md` | Wiki `lyux-os-builder` | Build ISO, Ansible, capture master, overlay : domaine os-builder. |
-| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections services web, Cockpit, LAM, GLPI admin, Traefik, Kuma, déploiement serveur) | Wiki `lyux-server` / doc transverse | Administration serveur/infra. |
-| `.github/docs/PROJECT.md`, `ROADMAP.md`, `TEST_INFRA.md` | Wiki central archivé ou wiki transverse/org | Vision/projet transverse multi-repos. |
+| `lyux-desktop/docs/METHODE_BUILD_CLIENT.md` | 🏗️ [`lyux-os-builder` wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | Build ISO, Ansible, capture master, overlay |
+| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections serveur) | 🧰 [`lyux-server` wiki](https://github.com/Luux-Manchot/lyux-server/wiki) | Cockpit, LAM, GLPI admin, Traefik, Kuma, Docker |
+| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections lab/build VM) | 🏗️ [`lyux-os-builder` wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) | VirtualBox/Vagrant/build/lab |
+| `PROJECT.md`, `ROADMAP.md`, `TEST_INFRA.md` | 🗃️ Wiki central / org | Vision transverse multi-repos |
+
+---
+
+## 🔗 Écosystème LyuX
+
+| Repo | Rôle | Wiki |
+|---|---|---|
+| `lyux-desktop` | Poste client, apps, UX KDE | **Vous êtes ici** |
+| `lyux-server` | API, Cockpit, infra, annuaire, services | [Wiki](https://github.com/Luux-Manchot/lyux-server/wiki) |
+| `lyux-os-builder` | ISO, Ansible, profil desktop, lab VM | [Wiki](https://github.com/Luux-Manchot/lyux-os-builder/wiki) |
+| `LyuX` *(archivé)* | Ancien monorepo / index historique | [Wiki](https://github.com/Luux-Manchot/LyuX/wiki) |

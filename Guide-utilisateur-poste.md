@@ -1,16 +1,20 @@
-# Guide utilisateur — poste LyuX
+# 🚀 Guide utilisateur — poste LyuX
 
-Guide orienté **utilisateur/enseignant/élève** pour le poste client LyuX. 
+Guide orienté **utilisateur / enseignant / élève** pour le poste client LyuX.
 
-> Source adaptée : `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections poste/client). Les sections administration serveur (Cockpit, LAM, GLPI admin, Traefik, Uptime Kuma, Docker, etc.) doivent aller dans le wiki [`lyux-server`](https://github.com/Luux-Manchot/lyux-server/wiki).
+> 📌 Source adaptée : `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (sections poste/client).  
+> Les sections **administration serveur** (Cockpit, LAM, GLPI admin, Traefik, Uptime Kuma, Docker...) vont sur [`lyux-server` wiki](https://github.com/Luux-Manchot/lyux-server/wiki).
 
-## 1. Connexion et profils
+---
 
-L'écran de connexion SDDM affiche uniquement identifiant + mot de passe (liste utilisateurs masquée). Les comptes sont gérés centralement (Samba-AD/LDAP) ; le poste ne stocke pas l'état critique.
+## 1. 🔐 Connexion et profils
+
+L'écran de connexion **SDDM** affiche identifiant + mot de passe (liste utilisateurs masquée).  
+Les comptes sont gérés centralement (Samba-AD/LDAP) : **aucun état critique n'est stocké localement**.
 
 ### Comptes de test (lab uniquement)
 
-> ⚠️ Identifiants de **lab/test**. Ne pas utiliser en production.
+> ⚠️ **Lab/test uniquement — ne pas utiliser en production.**
 
 | Utilisateur | Login | Mot de passe | Rôle / salle |
 |---|---|---|---|
@@ -23,74 +27,105 @@ L'écran de connexion SDDM affiche uniquement identifiant + mot de passe (liste 
 | Claire Fontaine | `claire.viesco` | `VieSco2026!` | Vie Scolaire |
 | Administrateur IT | `lyux-admin` | `LyuxAdmin2026!` | Admin système |
 
-## 2. Bureau et espaces de travail
+---
 
-Après connexion (KDE Plasma X11) :
+## 2. 🖥️ Bureau et espaces de travail
 
-- **`~/Espace_Personnel`** : dossier personnel réseau, monté automatiquement à la session (pam_mount). Suit l'utilisateur sur les postes du lycée.
-- **`~/Partages_Classes/<Classe>`** :
-  - `Distribution/` : lecture seule élèves, écriture prof (sujets/TP).
-  - `Depot_Devoirs/` : dépôt élève avec permissions strictes (POSIX ACL + sticky bit `1773`) : un élève ne peut pas voir/modifier/supprimer les devoirs des autres.
+Après connexion (**KDE Plasma X11**) :
 
-Voir aussi [Applications](Applications) pour l'assistant Welcome au premier démarrage.
+| Espace | Chemin | Description |
+|---|---|---|
+| 📁 **Espace personnel** | `~/Espace_Personnel` | Dossier réseau privé, monté automatiquement (pam_mount), suit l'utilisateur |
+| 🏫 **Partages de classe** | `~/Partages_Classes/<Classe>` | Partages pédagogiques par classe |
+| 📤 **Distribution** | `.../Distribution/` | Lecture seule élèves, écriture prof (sujets/TP) |
+| 📥 **Dépôt devoirs** | `.../Depot_Devoirs/` | Dépôt élève avec ACL + sticky bit `1773` (pas de lecture/modif/suppression des devoirs des autres) |
 
-## 3. Salles pilotes
+💡 Au premier démarrage, [Application Welcome](Application-Welcome) guide l'utilisateur selon son rôle.
 
-### B204 — NSI / Informatique
+---
 
-- Poste prof `b204-prof` : Veyon Master, Python 3.12, VS Code, Thonny, GeoGebra, LibreOffice.
-- Postes élèves `b204-pc01`, `b204-pc02` : Veyon Service, Thonny, VS Code, Idle, Turtle, SQLite Browser, Firefox.
+## 3. 🏫 Salles pilotes
 
-### S102 — Sciences / Physique-Chimie & SVT
+### Salle B204 — NSI / Informatique
 
-- Poste prof `s102-prof` : Veyon Master, Avogadro, Tracker, Audacity, LibreOffice Calc.
-- Postes élèves `s102-pc01`, `s102-pc02` : Veyon Service, Avogadro, Tracker, Stellarium, PyMOL, GDM.
+| Poste | Rôle | Logiciels clés |
+|---|---|---|
+| `b204-prof` | Enseignant | Veyon Master, Python 3.12, VS Code, Thonny, GeoGebra, LibreOffice |
+| `b204-pc01`, `b204-pc02` | Élèves | Veyon Service, Thonny, VS Code, Idle, Turtle, SQLite Browser, Firefox |
 
-## 4. Supervision pédagogique (Veyon)
+### Salle S102 — Sciences / Physique-Chimie & SVT
 
-Veyon permet la gestion de classe :
+| Poste | Rôle | Logiciels clés |
+|---|---|---|
+| `s102-prof` | Enseignant | Veyon Master, Avogadro, Tracker, Audacity, LibreOffice Calc |
+| `s102-pc01`, `s102-pc02` | Élèves | Veyon Service, Avogadro, Tracker, Stellarium, PyMOL, GDM |
 
-- **Authentification RSA** : clé publique sur postes élèves ; clé privée uniquement sur poste enseignant (groupe `professeurs`).
-- **Fonctions** : vue mosaïque temps réel, verrouillage écrans, démonstration écran prof, partage/récupération de fichiers, arrêt/redémarrage collectif.
+---
 
-> La configuration/déploiement des clés Veyon est côté build/Ansible : voir wiki [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+## 4. 👨‍🏫 Supervision pédagogique (Veyon)
 
-## 5. Signaler un problème
+Veyon remplace les solutions propriétaires de gestion de classe.
 
-Utiliser [Application Report](Application-Report) (`lyux-report`) depuis le bureau :
+| Fonction | Usage |
+|---|---|
+| 👀 **Vue mosaïque** | Visualisation temps réel des écrans élèves |
+| 🔒 **Verrouillage écrans** | Pause / recentrer l'attention |
+| 📺 **Démonstration** | Diffusion écran prof sur les postes élèves |
+| 📁 **Partage fichiers** | Envoi/récupération de documents |
+| ⏻ **Arrêt/redémarrage** | Action collective fin de séance |
+
+> 🔑 Authentification RSA : clé publique sur postes élèves, clé privée uniquement sur poste enseignant (groupe `professeurs`).  
+> Déploiement/config clés : [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+
+---
+
+## 5. 🆘 Signaler un problème
+
+Utiliser [Application Report](Application-Report) (`lyux-report`) :
 
 1. Le widget pré-remplit les infos machine/session.
-2. Choisir catégorie, décrire le problème, option capture d'écran.
+2. Choisir une catégorie, décrire le problème, option capture d'écran.
 3. Le ticket est envoyé à GLPI/API LyuX Control.
 
-## 6. Démarrage rapide (lab Windows / démo)
+---
 
-Depuis la racine du workspace/projet :
+## 6. 🧪 Démarrage rapide (lab Windows / démo)
 
-1. Lancer `lyux-desktop/applications/Lancer-LyuX.bat` (ou `lancer-lyux.ps1`).
-2. Le portail/hub de démo s'ouvre sur `http://localhost:8000`.
+```powershell
+# Depuis la racine du workspace
+lyux-desktop\applications\Lancer-LyuX.bat
+# ou
+.\lyux-desktop\applications\lancer-lyux.ps1
+```
 
-Pour le lab VM (déploiement VirtualBox/Vagrant, scripts de test), voir wiki [`lyux-os-builder`](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+Le portail/hub de démo s'ouvre sur `http://localhost:8000`.
 
-## 7. FAQ poste
+> Pour le lab VM (VirtualBox/Vagrant/scripts), voir [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki).
+
+---
+
+## 7. ❓ FAQ poste
 
 ### Élève a oublié son mot de passe ?
+Réinitialisation par enseignant autorisé / Vie Scolaire / admin via LAM (côté serveur).  
+👉 [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
 
-Réinitialisation par un enseignant autorisé / Vie Scolaire / admin via l'outil d'annuaire (LAM, côté serveur). Voir wiki [`lyux-server`](https://github.com/Luux-Manchot/lyux-server/wiki).
-
-### Clavier en QWERTY / disposition ?
-
-Postes configurés en AZERTY (`fr_FR.UTF-8`, `pc105 latin9`). Sélecteur de disposition disponible dans la barre KDE et sur SDDM.
+### Clavier en QWERTY / mauvaise disposition ?
+Postes configurés en AZERTY (`fr_FR.UTF-8`, `pc105 latin9`). Sélecteur disponible dans KDE et sur SDDM.
 
 ### L'élève peut installer des logiciels / modifier le système ?
-
 Non. Pas de `sudo` pour les élèves, bureau KDE protégé par Kiosk.
 
 ### Le poste n'apparaît pas dans le parc ?
+Vérifier connectivité API `:8000`, logs `/var/log/lyux-install.log` (live), et enrôlement `POST /api/v1/parc/enroll`.  
+👉 [Créer un poste client](Creer-un-poste-client)
 
-Vérifier connectivité API `:8000`, logs install (`/var/log/lyux-install.log` sur live), et enrôlement `POST /api/v1/parc/enroll`. Voir [Créer un poste client](Creer-un-poste-client).
+---
 
-## Source
+## 🔗 Voir aussi
 
-- Adapté de : `.github/docs/GUIDE_UTILISATEUR_COMPLET.md`
-- À scinder définitivement : parties serveur -> `lyux-server` wiki ; parties build/lab VM -> `lyux-os-builder` wiki.
+- [Applications](Applications)
+- [Créer un poste client](Creer-un-poste-client)
+- [Logiciels et compatibilité](Logiciels-et-compatibilite)
+- [wiki lyux-server](https://github.com/Luux-Manchot/lyux-server/wiki)
+- [wiki lyux-os-builder](https://github.com/Luux-Manchot/lyux-os-builder/wiki)
